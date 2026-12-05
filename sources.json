@@ -1,12 +1,12 @@
 {
-  "version": "1.25b",
-  "firefoxVersion": "161.0",
+  "version": "1.25.1b",
+  "firefoxVersion": "161.0.1",
   "x86_64-linux": {
-    "url": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.linux-x86_64.tar.xz",
-    "hash": "sha256-IhkLkjpT71ZNI3LrA4VfMnxzYSuCffqfCi+VhhHvrv0="
+    "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.linux-x86_64.tar.xz",
+    "hash": "sha256-NmzFRPa0sEGBXn9HUu3CtJHmqLCpQ9K8sE/nzZRa/yk="
   },
   "aarch64-linux": {
-    "url": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.linux-aarch64.tar.xz",
-    "hash": "sha256-UTnO7GGui4bkFD5U14+ogh3E+Dw/XDT+RXApOZOcFIE="
+    "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.linux-aarch64.tar.xz",
+    "hash": "sha256-0rgcwimimmHXhz2aw2syeaVECpqBz8xHU1ayPQ49bAs="
   }
 }
